@@ -1,11 +1,11 @@
 # Future Work
 
 Current requirements:
-Linear ring - minimum 3 points for polygons,
-Line segment - minimum 2 points for lines,
-Clipping polygon, lines and points,
-Not invalid polygons - must be simple - not self intersections,
-Simplification - topology preserving - create an index.
+- Linear ring - minimum 3 points for polygons,
+- Line segment - minimum 2 points for lines,
+- Clipping polygon, lines and points,
+- Not invalid polygons - must be simple - not self intersections,
+- Simplification - topology preserving - create an index.
 
 ## Clip Line
 
