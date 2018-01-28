@@ -74,6 +74,7 @@ Topology preserving requires a R*Tree or some sort of index to maintain adjacent
 
 ### Types
 Problem with current implementation:
+- Create an tree (like RTree or AVL) to ensure polygon doesn't self intersect/remains simple.
 - Invalid geometries - current bug
 - 2 points for lines
 - 3 points for polygons.
@@ -85,6 +86,6 @@ At least move to Liang-Barsky - more performant?
 https://github.com/w8r/martinez
 
 ### Simplification
-Create a RTree or similar (Quadtree or STR-tree) for use with topology preserving simplification
-How to http://tschaub.net/blog/2014/03/04/topology-preserving-simplification.html
+- Create a RTree or similar (Quadtree or STR-tree) for use with topology preserving simplification
+- How to http://tschaub.net/blog/2014/03/04/topology-preserving-simplification.html
 
