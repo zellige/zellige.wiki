@@ -1,18 +1,25 @@
 # Future Work
 
-Current requirements:
+## Current Requirements
 - Linear ring - minimum 3 points for polygons,
 - Line segment - minimum 2 points for lines,
 - Clipping polygon, lines and points,
 - Not invalid polygons - must be simple - not self intersections,
 - Simplification - topology preserving - create an index.
 
+### Current Implementation
+
+- Clip Line - Cohen-Sutherland
+- Clip Polygon - Sutherland-Hodgman
+- Quantize points/lines/polygons
+- Simplification - None
+
 ## Clip Line
 
-Summary:
+### Summary:
 http://www.netgraphics.sk/clipping-an-abcissa
 
-Comparison
+### Comparison
 http://ijarcsse.com/Before_August_2017/docs/papers/Volume_7/1_January2017/V7I1-0149.pdf
 
 ### Cohen-Sutherland
@@ -24,6 +31,9 @@ https://www.cs.helsinki.fi/group/goa/viewing/leikkaus/lineClip.html
 More complicated but more efficient - replaces division and multiplication with addition and division by 2.
 
 ## Clip Polygon
+
+More general approach:
+- https://en.wikipedia.org/wiki/Boolean_operations_on_polygons
 
 ### Sutherland-Hodgman
 
@@ -43,26 +53,24 @@ More efficient than Vatti.
 
 https://en.wikipedia.org/wiki/Greiner%E2%80%93Hormann_clipping_algorithm
 
+### Martinez-Rueda 
+
+http://www4.ujaen.es/~fmartin/bool_op.html
+
 ## Simplification
 https://www.jasondavies.com/simplify/
 
 Topology preserving requires a R*Tree or some sort of index to maintain adjacent polgyons:
 “The number of intersection tests can be reduced drastically using a spatial index, e.g. an R*-tree is used in the current implementation (RBush) with excellent results.”
 
-## Current Implementation
-Clip Line - Cohen-Sutherland
-Clip Polygon - Sutherland-Hodgman
-Quantize points/lines/polygons
-Simplification - None
-
 ## Checks
-SELECT
+```SELECT
 	ST_AsText(location(ST_IsValidDetail(
 		ST_GeomFromText(
 			'POLYGON((1453 1105, 1453 1105,  … , 1453 1104, 1453 1105))'
 		)
 	))) AS good_line
-
+```
 
 ## Proposed Future Work
 
@@ -73,7 +81,7 @@ Problem with current implementation:
 - 3 points for polygons.
 
 ### Clip Line
-At least move to Liang-Barsky - more performant
+At least move to Liang-Barsky - more performant?
 
 ### Clip Polygon
 https://github.com/w8r/martinez
