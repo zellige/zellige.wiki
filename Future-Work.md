@@ -4,13 +4,14 @@
 - Clipping polygon, lines and points,
 - Not invalid polygons - must be simple - not self intersections,
 - Simplification - topology preserving - create an index.
+- Read GeoJSON.
 
 ### Current Implementation
 
 - Clip Line - Cohen-Sutherland
 - Clip Polygon - Sutherland-Hodgman
 - Quantize points/lines/polygons
-- Simplification - None
+- Simplification - Douglas-Peucker
 
 ## Clip Line
 
@@ -71,6 +72,10 @@ Topology preserving requires a R*Tree or some sort of index to maintain adjacent
 ```
 
 ## Proposed Future Work
+
+### Flexible Input Type
+
+GeoJSON uses 50% of the computation and and most of the memory.  Switching to WKT/WKB should reduce this overhead.
 
 ### Types
 Problem with current implementation:
