@@ -1,5 +1,3 @@
-# Future Work
-
 ## Current Requirements
 - Linear ring - minimum 3 points for polygons,
 - Line segment - minimum 2 points for lines,
