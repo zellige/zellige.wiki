@@ -76,7 +76,9 @@ Topology preserving requires a R*Tree or some sort of index to maintain adjacent
 
 ### Flexible Input Type
 
-GeoJSON uses 50% of the computation and and most of the memory.  Switching to WKT/WKB should reduce this overhead and having separate properties.
+GeoJSON uses 50% of the computation and most of the memory.  
+
+Switching to WKT/WKB should reduce this overhead and having separate properties from geometry format.
 
 ### Types
 Problem with current implementation:
