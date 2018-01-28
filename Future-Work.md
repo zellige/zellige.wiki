@@ -12,6 +12,7 @@
 - Clip Polygon - Sutherland-Hodgman
 - Quantize points/lines/polygons
 - Simplification - Douglas-Peucker
+- hs-geojson for GeoJSON parsing.
 
 ## Clip Line
 
