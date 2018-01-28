@@ -80,6 +80,8 @@ GeoJSON uses 50% of the computation and most of the memory.
 
 Switching to WKT/WKB should reduce this overhead and having separate properties from geometry format.
 
+This would allow custom properties like precomputing areas for simplification.
+
 ### Types
 Problem with current implementation:
 - Create an tree (like RTree or AVL) to ensure polygon doesn't self intersect/remains simple.
